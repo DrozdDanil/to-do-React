@@ -1,0 +1,21 @@
+.MyButton {
+	border: none;
+	border-radius: 10px;
+	text-decoration: none;
+	color: white;
+	background: #fcbe24 ;
+	box-shadow: 0 5px 0 #ceb26b;
+	padding: 7.5px;
+	width: 85%;
+	margin-top: 5px;
+	margin-bottom: 15px;
+	cursor: pointer;
+	font-size: 17px;
+}
+
+.MyButton:hover {
+	background: #ceb26b;
+	box-shadow: none;
+	position: relative;
+	top: 5px;
+}

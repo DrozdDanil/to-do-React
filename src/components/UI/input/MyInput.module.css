@@ -1,0 +1,17 @@
+.myInput {
+	padding: 12px 16px;
+	border: 2px solid #e0e0e0;
+	border-radius: 8px;
+	font-size: 16px;
+	outline: none;
+	transition: all 0.3s ease;
+	width: 100%;
+	max-width: -webkit-fill-available;
+	background: #fff;
+	color: #333;
+}
+
+.myInput:focus {
+	border-color: #fcbe24; 
+	box-shadow: 0 0 0 3px rgba(252, 190, 36, 0.2); 
+}
